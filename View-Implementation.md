@@ -1,3 +1,5 @@
+By Neoco on 30th December 2016 @NULL TEAM
+
 ## Introduction
 
 view 的主要作用是读取 game model 中由前端 engine 创造并控制或由 socket 从后端读取并写入的各种 ball 的数据，然后在 canvas 中渲染绘制出来。
