@@ -6,6 +6,7 @@ If you want to
 - [Engine implementation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Engine-implementation)
 - [Skill implementation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Skill-Implementation)
 - [Bullet implementation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Bullet-implementation)
-- [Launcher implementation]
+- [Launcher implementation](#launcher-implementation)
 
+<a name="launcher-implementation">
 ## Launcher implementation
