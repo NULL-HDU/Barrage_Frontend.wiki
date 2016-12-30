@@ -1,3 +1,5 @@
+By Arthury on 30th December 2016 @NULL TEAM
+
 ## Introduction
 
 Engine 控制 Socket 的解析与 View 的渲染的速度比例。
