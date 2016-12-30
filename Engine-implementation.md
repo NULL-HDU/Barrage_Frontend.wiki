@@ -245,6 +245,7 @@ let keyboard = (keyCode) => {
 缺点：四叉树对于区域查询，效率比较高。但如果空间对象分布不均匀，随着地理空间对象的不断插入，四叉树的层次会不断地加深，将形成一棵严重不平衡的四叉树，那么每次查询的深度将大大的增多，从而导致查询效率的急剧下降。
 
 
+``` javascript
 /*
  * Split the node into 4 subnodes
  */
@@ -371,3 +372,4 @@ Quadtree.prototype.insert = function(pRect) {
         }
     }
 };
+```
