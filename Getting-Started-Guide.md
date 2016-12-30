@@ -33,7 +33,7 @@ cd ..
 docker-comopse up -d
 ```
 
-if you want to change the port of barrage-server, you should modify ![barrage-server/docker-compose.yml](https://github.com/NULL-HDU/barrage-server/blob/master/docker-compose.yml)
+if you want to change the port of barrage-server, you should modify [barrage-server/docker-compose.yml](https://github.com/NULL-HDU/barrage-server/blob/master/docker-compose.yml)
 
 <a name="choose-an-editor"></a>
 ## Part 3 - Choose an Editor
