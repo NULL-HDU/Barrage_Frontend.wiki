@@ -1,6 +1,6 @@
 ## 总体架构图
 
-![all](http://7xtgln.com1.z0.glb.clouddn.com/%E7%89%88%E9%9D%A2%2012.png)
+![all](http://7xtgln.com1.z0.glb.clouddn.com/all.png)
 
 该游戏分前后端，前端项目为 [Barrage_Frontend](https://github.com/NULL-HDU/Barrage_Frontend)，后端项目为[ barrage-server](https://github.com/NULL-HDU/barrage-server)。
 
