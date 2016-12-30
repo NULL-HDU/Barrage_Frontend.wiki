@@ -1,8 +1,4 @@
-# Protocal for socket and backend
-
-## Barrage Protocal
-
-## **message introduce**
+## message introduce
 
 message描述的是socket与backend进行交互时的数据格式。
 
