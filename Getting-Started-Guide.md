@@ -1,4 +1,12 @@
+## Contents
+- [Part 1 - Introduction](#introduction)
+- [View implementation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/View-Implementation)
+- [Socket implementation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Socket-implementation)
+- [Engine implementation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Engine-implementation)
+- [Skill implementation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Skill-Implementation)
+- [Bullet implementation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Bullet-implementation)
 
+<a name="introduction"></a>
 ## Part 1 - Introduction
 
 By **Arthury** on 30th December 2016 @NULL TEAM
