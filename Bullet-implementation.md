@@ -1,3 +1,5 @@
+By MephistoMMM on 30th December 2016 @NULL TEAM
+
 ## Introduction
 
 bullet 表示一个子弹对象，每个玩家通过操纵 airplane 发射子弹相互攻击进行游戏。
