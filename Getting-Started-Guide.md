@@ -4,6 +4,7 @@
 - [Part 3 - Choose an Editor](#choose-an-editor)
 - [Part 4 - Architecture Design](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Architecture-Design)
 - [Part 5 - API Documentation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/API-Documentation)
+- [Part 6 - Contributors Guide](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Contributors-Guide)
 
 <a name="introduction"></a>
 ## Part 1 - Introduction
