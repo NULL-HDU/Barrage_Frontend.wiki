@@ -1,5 +1,6 @@
 ## Contents
 - [Part 1 - Introduction](#introduction)
+- [Part 2 - Installation](#installation)
 - [View implementation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/View-Implementation)
 - [Socket implementation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Socket-implementation)
 - [Engine implementation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Engine-implementation)
@@ -16,5 +17,9 @@ In this tutorial we're going to cover setting-up a development environment with 
 If you trust us that you do need a local web server for development, then you can skip the explanation below and head directly to part 2.
 
 If you'd like to know the reasoning why, please read on ...
+
+<a name="installation"></a>
+## Part 2 - Installation
+
 
 
