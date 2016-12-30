@@ -57,4 +57,5 @@ npm run webpack-pro
 
 
 [^footnoot1]: 环境的不同只是 **NODE_ENV** 这个环境变量的值得不同, e.g. NODE_ENV=development
+
 [^footnoot2]: /static/dist/* 和 /static/index.html 都会被 git 忽略。
