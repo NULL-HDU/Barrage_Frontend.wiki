@@ -22,6 +22,22 @@ If you'd like to know the reasoning why, please read on ...
 <a name="installation"></a>
 ## Part 2 - Installation
 
+### frontend 
+
+see [Building-by-Webpack-tutorial](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Building-by-Webpack-tutorial)
+
+### backend deploy
+
+```sh
+git clone https://github.com/NULL-HDU/barrage-server.git
+cd barrage-server/docker
+docker build -t goself .
+cd ..
+docker-comopse up -d
+```
+
+if you want to change the port of barrage-server, you should modify barrage-server/docker-compose.yml
+
 <a name="choose-an-editor"></a>
 ## Part 3 - Choose an Editor
 
@@ -54,7 +70,6 @@ Visit the JetBrains WebStorm web site.
 Although primarily developed for building web site code, Brackets has really come into its own lately. It's a free open-source code editor and runs across Windows, OS X and Linux. It's actually written in JavaScript and is incredibly hackable, with new versions and extensions released every couple of weeks. It has a modern and dark UI, probably familiar to anyone who uses Adobe Creative Suite. Well worth considering, especially if you're after a free editor.
 
 Visit the Brackets web site.
-
 
 
 
