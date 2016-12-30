@@ -1,4 +1,4 @@
-If you want to 
+If you want to have a better acknowledge of Barrage, please see the source code by yourself.
 
 ## Contents
 - [View implementation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/View-Implementation)
