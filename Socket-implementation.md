@@ -1,3 +1,5 @@
+By yummyLcj on 30th December 2016 @NULL TEAM
+
 ##socket传输数据格式
 为了尽量解决网速慢的问题，减少数据的传输量，因此采用二进制来传输数据
 ###dataview
