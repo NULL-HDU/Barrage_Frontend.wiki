@@ -2,21 +2,37 @@
 
 ## Barrage Protocal
 
-*significant '<f>' means be used for future or it may not be used.*
-*protocal binary is encoded in big endian* [参考资料：endianness](https://quip.com/4aD8ApCTzGwL) 
-
-
-* 标记 '<f>' 意味着 该消息在未来可能会用到或则不会用到*
-* 数据结构看最下方
-
 ## **message introduce**
 
-message描述的是socket与backend进行交互时的数据格式，message的组成如下图所示
+message描述的是socket与backend进行交互时的数据格式。
+
+*数据结构看最下方*
+
+## endian
+
+协议的所有二进制数据用 big endian 编码，如果你已了解 big endian，可以跳过该小节：
+
+
+> When you save binary data you need to decide on something called endianness. The word sounds complicated but all it means is, “the order in which you write your bytes”.
+>
+> This sounds odd since we, as humans, always write our numbers the same way. When we write the number 5,273, the 5 comes first, the 2 second, 7 is next, and finally the 3. In this example, the “5” is called the most significant digit and the 3 is the least significant digit. You’d never think to write that number in reverse as 3,725. That would be ridiculous.
+>
+> However, in binary encoding, you do have to make this choice with the order you write bytes. There are two kinds of endianness — big endian and little endian. Big endian is when you write your most significant byte first and little endian is when you write your least significant byte first.
+>
+> For example, let’s take the decimal number 287,454,020 which is 0x11223344in hexidecimal.The most significant byte is 0x11 and the least significant byte is 0x44.
+>
+> Encoding this in **big endian** looks like:  11 22 33 44
+>
+> and encoding in **little endian** looks like:  44 33 22 11
+
 
 
 ## base form of message
 
-[Image: file:///-/blob/DBeAAAyfs1D/iDonBTIBBiJDZuREoK5Q_w]
+message的组成如下图所示:
+
+![message](http://d.pr/i/5Tw+)
+
 ```
 
 `message length(Uint32) + timestamp(float64) + message type(Uint8) + message body(this is different struct from different message types)`
@@ -33,6 +49,8 @@ message描述的是socket与backend进行交互时的数据格式，message的�
 ```
 
 ## **Message Body**
+
+*标记 '<f>' 意味着 该消息在未来可能会用到或则不会用到*
 
 以下为服务器与客户端交互时的body的数据结构
 
@@ -311,6 +329,5 @@ state: uint8, 状态，详情请看footnote3
     Dead = 1
     Disappear = 2
 ```
-
 
 
