@@ -2,11 +2,7 @@
 - [Part 1 - Introduction](#introduction)
 - [Part 2 - Installation](#installation)
 - [Part 3 - Choose an Editor](#choose-an-editor)
-- [View implementation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/View-Implementation)
-- [Socket implementation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Socket-implementation)
-- [Engine implementation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Engine-implementation)
-- [Skill implementation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Skill-Implementation)
-- [Bullet implementation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Bullet-implementation)
+- [Part 4 - API Documentation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/API-Documentation)
 
 <a name="introduction"></a>
 ## Part 1 - Introduction
