@@ -6,7 +6,6 @@ If you want to have a better acknowledge of Barrage, please see the source code 
 - [Engine implementation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Engine-implementation)
 - [Skill implementation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Skill-Implementation)
 - [Bullet implementation](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Bullet-implementation)
-- [Launcher implementation](#launcher-implementation)
+- [Launcher process](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Launcher-Process)
 
-<a name="launcher-implementation">
 ## Launcher implementation
