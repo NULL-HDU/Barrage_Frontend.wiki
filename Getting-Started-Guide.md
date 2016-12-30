@@ -19,11 +19,11 @@ If you'd like to know the reasoning why, please read on ...
 <a name="installation"></a>
 ## Part 2 - Installation
 
-### frontend 
+### Frontend 
 
-see [Building-by-Webpack-tutorial](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Building-by-Webpack-tutorial)
+Move to [Building-by-Webpack-tutorial](https://github.com/NULL-HDU/Barrage_Frontend/wiki/Building-by-Webpack-tutorial)
 
-### backend deploy
+### Backend Deploy
 
 ```sh
 git clone https://github.com/NULL-HDU/barrage-server.git
