@@ -1,3 +1,5 @@
+By MephistoMMM on 30th December 2016 @NULL TEAM
+
 ## Introduction
 
 各个 skill 的作用都是产生 bullet ，但一个 skill 中的 bullet 不是在 skill 函数的一次调用中就全部产生完毕的，skill 也是有作用时间的。每次引擎运行都会调用一遍处于激活状态的 skill。
