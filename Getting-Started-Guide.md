@@ -36,7 +36,7 @@ cd ..
 docker-comopse up -d
 ```
 
-if you want to change the port of barrage-server, you should modify barrage-server/docker-compose.yml
+if you want to change the port of barrage-server, you should modify ![barrage-server/docker-compose.yml](https://github.com/NULL-HDU/barrage-server/blob/master/docker-compose.yml)
 
 <a name="choose-an-editor"></a>
 ## Part 3 - Choose an Editor
@@ -70,6 +70,5 @@ Visit the JetBrains WebStorm web site.
 Although primarily developed for building web site code, Brackets has really come into its own lately. It's a free open-source code editor and runs across Windows, OS X and Linux. It's actually written in JavaScript and is incredibly hackable, with new versions and extensions released every couple of weeks. It has a modern and dark UI, probably familiar to anyone who uses Adobe Creative Suite. Well worth considering, especially if you're after a free editor.
 
 Visit the Brackets web site.
-
 
 
